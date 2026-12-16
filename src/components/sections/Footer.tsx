@@ -133,7 +133,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="font-medium underline underline-offset-4 transition-all duration-200 hover:text-gold-light focus-visible:ring-2 focus-visible:ring-ring"
               >
-                Winner Tech
+                Winner Digital
               </a>
             </li>
           </ul>
